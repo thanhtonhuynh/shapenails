@@ -7,7 +7,7 @@ export const pedicure: Category = {
       title: "Express Pedicure",
       description:
         "A quick yet refreshing pedicure that includes a warm soak, nail trimming, shaping, cuticle cleaning, moisturizing lotion, and your choice of polish for a clean and polished finish. Perfect for those on the go!",
-      price: 32,
+      price: 35,
       addOns: [
         { title: "Gel Removal", price: 5 },
         { title: "French Tips Gel", price: 10 },
